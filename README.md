@@ -62,3 +62,4 @@ Com mais tempo acredito que evoluiria esses pontos:
 -   Evoluir para outra API para ter mais dados para mostrar e comparar.
 -   Criar autenticação e relacionar dados de consulta a usuários.
 -   Evolução da paginação dos dados no back-end.
+-   Teste teste
